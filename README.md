@@ -20,7 +20,7 @@ What I took from it:
 - The 3-neuron network catches almost half of the defaulters, compared with about a quarter for logistic regression, but it also turns away more good clients. If an unpaid loan costs the bank more than rejecting a good client, this is the model I'd use.
 - Recent payment behavior matters much more than demographics. In the logistic regression each extra month of delay roughly doubles the odds of default (OR = 2.12), while age, sex and education aren't significant.
 
-![Pruned classification tree](images/pruned_tree.png)
+![Fuzzy C-Means clusters](images/05_fcm_clusters_pca.png)
 
 ## Also in the project
 
